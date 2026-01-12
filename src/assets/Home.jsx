@@ -17,6 +17,7 @@ export default function Home() {
       <Left></Left>
       <div className="lg:w-[42%] p-2.5 mt-[40px] overflow-auto flex flex-col justify-center items-center gap-3">
         <Link to={'/2'} className="w-[800px] h-20 bg-pink-600">
+           
           
 
         </Link>
